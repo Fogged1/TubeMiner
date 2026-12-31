@@ -1,0 +1,257 @@
+{
+  "fps": 30,
+  "notes": "Only these recipes are implemented examples. Manifest actions list creative suggestions, not guaranteed one-click runtime commands. All times are frames.",
+  "recipes": [
+    {
+      "id": "character-idle",
+      "category": "characters",
+      "description": "Gentle head motion plus periodic blink.",
+      "durationFrames": 180,
+      "clips": [
+        {
+          "type": "idle"
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-talk",
+      "category": "characters",
+      "description": "Illustrative mouth switching, not phoneme-aligned lip-sync.",
+      "durationFrames": 180,
+      "clips": [
+        {
+          "type": "idle"
+        },
+        {
+          "type": "blink"
+        },
+        {
+          "type": "talk",
+          "durationFrames": 180
+        }
+      ]
+    },
+    {
+      "id": "character-wave",
+      "category": "characters",
+      "description": "Right arm and forearm perform a greeting gesture.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "blink"
+        },
+        {
+          "type": "wave",
+          "durationFrames": 120
+        }
+      ]
+    },
+    {
+      "id": "character-walk",
+      "category": "characters",
+      "description": "Stylized front-view walk-in-place. Add root movement to travel.",
+      "durationFrames": 150,
+      "clips": [
+        {
+          "type": "walk",
+          "durationFrames": 150
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-nod",
+      "category": "characters",
+      "description": "One deliberate nod.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "nod",
+          "durationFrames": 60,
+          "startFrame": 15
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-react",
+      "category": "characters",
+      "description": "Switch from surprise to relief.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "expression",
+          "value": "surprised",
+          "durationFrames": 55
+        },
+        {
+          "type": "expression",
+          "value": "happy",
+          "startFrame": 55,
+          "durationFrames": 65
+        }
+      ]
+    },
+    {
+      "id": "prop-enter",
+      "category": "props",
+      "description": "Slide and fade in any prop.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "move",
+          "from": [
+            0,
+            40
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "durationFrames": 25
+        },
+        {
+          "type": "fade",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 25
+        }
+      ]
+    },
+    {
+      "id": "scroll-writing-reveal",
+      "asset": "pro-02-open-scroll",
+      "description": "Reveal decorative writing on an already open scroll.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "fade",
+          "target": "writing",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 90
+        }
+      ]
+    },
+    {
+      "id": "jar-lid-lift",
+      "asset": "pro-07-clay-jar",
+      "description": "Move the lid upward while retaining the jar body.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "move",
+          "target": "lid",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -55
+          ],
+          "durationFrames": 45
+        }
+      ]
+    },
+    {
+      "id": "compass-needle",
+      "asset": "pro-20-compass",
+      "description": "A deliberate compass-needle rotation around its own anchor.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "rotate",
+          "target": "needle",
+          "from": -35,
+          "to": 45,
+          "durationFrames": 100
+        }
+      ]
+    },
+    {
+      "id": "chart-grow",
+      "asset": "gra-01-growth-chart",
+      "description": "Stagger three bars from the common baseline.",
+      "durationFrames": 150,
+      "clips": [
+        {
+          "type": "scale",
+          "target": "bar-1",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 45,
+          "pivot": [
+            172,
+            407
+          ]
+        },
+        {
+          "type": "scale",
+          "target": "bar-2",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 65,
+          "pivot": [
+            272,
+            407
+          ]
+        },
+        {
+          "type": "scale",
+          "target": "bar-3",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 85,
+          "pivot": [
+            372,
+            407
+          ]
+        },
+        {
+          "type": "fade",
+          "target": "trend",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 100
+        }
+      ]
+    },
+    {
+      "id": "process-reveal",
+      "asset": "gra-03-three-step-process",
+      "description": "Reveal three process nodes in sequence.",
+      "durationFrames": 150,
+      "clips": [
+        {
+          "type": "fade",
+          "target": "step-1",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 25
+        },
+        {
+          "type": "fade",
+          "target": "step-2",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 65
+        },
+        {
+          "type": "fade",
+          "target": "step-3",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 105
+        }
+      ]
+    }
+  ]
+}

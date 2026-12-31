@@ -1,0 +1,353 @@
+{
+  "fps": 30,
+  "notes": "Included deterministic examples. Manifest actions are planning hints rather than automatically implemented commands.",
+  "recipes": [
+    {
+      "id": "character-idle",
+      "category": "characters",
+      "description": "Gentle head movement with pivot-aware blinking.",
+      "durationFrames": 180,
+      "clips": [
+        {
+          "type": "idle"
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-talk",
+      "category": "characters",
+      "description": "Illustrative mouth switching, not phoneme-aligned lip-sync.",
+      "durationFrames": 180,
+      "clips": [
+        {
+          "type": "talk",
+          "durationFrames": 180
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-wave",
+      "category": "characters",
+      "description": "A simple front-view greeting using arm and forearm pivots.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "wave",
+          "durationFrames": 120
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-walk",
+      "category": "characters",
+      "description": "A stylized walk-in-place, not physically simulated locomotion.",
+      "durationFrames": 150,
+      "clips": [
+        {
+          "type": "walk",
+          "durationFrames": 150
+        },
+        {
+          "type": "blink"
+        }
+      ]
+    },
+    {
+      "id": "character-nod",
+      "category": "characters",
+      "description": "A deliberate reaction nod.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "nod",
+          "startFrame": 15,
+          "durationFrames": 60
+        }
+      ]
+    },
+    {
+      "id": "character-react",
+      "category": "characters",
+      "description": "Surprise followed by an exaggerated happy reaction.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "expression",
+          "value": "surprised",
+          "durationFrames": 55
+        },
+        {
+          "type": "expression",
+          "value": "happy",
+          "startFrame": 55,
+          "durationFrames": 65
+        }
+      ]
+    },
+    {
+      "id": "prop-enter",
+      "category": "props",
+      "description": "A quick slide and fade entrance.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "move",
+          "from": [
+            0,
+            50
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "durationFrames": 22
+        },
+        {
+          "type": "fade",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 22
+        }
+      ]
+    },
+    {
+      "id": "button-press",
+      "asset": "m2-pro-15-big-red-button",
+      "description": "Press the top of the red button downward.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "move",
+          "target": "button",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            24
+          ],
+          "durationFrames": 30
+        }
+      ]
+    },
+    {
+      "id": "gift-lid-lift",
+      "asset": "m2-pro-12-surprise-gift",
+      "description": "Lift the gift lid and bow together.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "move",
+          "target": "lid",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -60
+          ],
+          "durationFrames": 50
+        },
+        {
+          "type": "move",
+          "target": "bow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -60
+          ],
+          "durationFrames": 50
+        }
+      ]
+    },
+    {
+      "id": "clock-hand-turn",
+      "asset": "m2-pro-09-alarm-clock",
+      "description": "Turn the clock hand group around the face center.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "rotate",
+          "target": "hands",
+          "from": 0,
+          "to": 120,
+          "durationFrames": 110
+        }
+      ]
+    },
+    {
+      "id": "phone-notification",
+      "asset": "m2-pro-03-smartphone",
+      "description": "Reveal and emphasize a generic notification card.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "fade",
+          "target": "notification",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 20
+        },
+        {
+          "type": "pulse",
+          "target": "notification",
+          "pivot": [
+            256,
+            192
+          ],
+          "startFrame": 20,
+          "durationFrames": 60
+        }
+      ]
+    },
+    {
+      "id": "controller-buttons",
+      "asset": "m2-pro-01-game-controller",
+      "description": "Emphasize the controller button cluster.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "pulse",
+          "target": "buttons",
+          "pivot": [
+            350,
+            256
+          ],
+          "durationFrames": 75
+        }
+      ]
+    },
+    {
+      "id": "mystery-cube-reveal",
+      "asset": "m2-pro-16-mystery-cube",
+      "description": "Pop in a mystery cube before the reveal beat.",
+      "durationFrames": 100,
+      "clips": [
+        {
+          "type": "scale",
+          "from": 0,
+          "to": 1,
+          "pivot": [
+            256,
+            256
+          ],
+          "durationFrames": 25
+        },
+        {
+          "type": "pulse",
+          "target": "question",
+          "pivot": [
+            321,
+            260
+          ],
+          "startFrame": 25,
+          "durationFrames": 60
+        }
+      ]
+    },
+    {
+      "id": "level-up-pop",
+      "asset": "m2-eff-06-level-up-badge",
+      "description": "Reveal the badge and lift its arrow.",
+      "durationFrames": 100,
+      "clips": [
+        {
+          "type": "scale",
+          "from": 0,
+          "to": 1,
+          "pivot": [
+            256,
+            256
+          ],
+          "durationFrames": 25
+        },
+        {
+          "type": "move",
+          "target": "arrow",
+          "from": [
+            0,
+            15
+          ],
+          "to": [
+            0,
+            -10
+          ],
+          "durationFrames": 70
+        }
+      ]
+    },
+    {
+      "id": "speedline-sweep",
+      "asset": "m2-eff-02-action-speedlines",
+      "description": "A short lateral speedline sweep; crop to the composition.",
+      "durationFrames": 90,
+      "clips": [
+        {
+          "type": "move",
+          "target": "speedlines",
+          "from": [
+            -30,
+            0
+          ],
+          "to": [
+            30,
+            0
+          ],
+          "durationFrames": 90
+        },
+        {
+          "type": "fade",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 10
+        }
+      ]
+    },
+    {
+      "id": "choice-emphasis",
+      "asset": "m2-eff-05-choice-cards",
+      "description": "Reveal both choices and emphasize the positive card.",
+      "durationFrames": 120,
+      "clips": [
+        {
+          "type": "fade",
+          "target": "left-choice",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 20
+        },
+        {
+          "type": "fade",
+          "target": "right-choice",
+          "from": 0,
+          "to": 1,
+          "durationFrames": 45
+        },
+        {
+          "type": "pulse",
+          "target": "left-choice",
+          "pivot": [
+            150,
+            260
+          ],
+          "startFrame": 45,
+          "durationFrames": 65
+        }
+      ]
+    }
+  ]
+}

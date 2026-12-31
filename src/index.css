@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f7f7f9;
+    color: #18181b;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  button:not(:disabled),
+  select:not(:disabled),
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft matte neutral scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(24, 24, 27, 0.14);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(24, 24, 27, 0.26);
+}
+
+/* Smooth camera motion keyframes for live stage preview */
+@keyframes kenBurnsZoomIn {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.1) translate(0, -1.5%); }
+}
+@keyframes kenBurnsZoomOut {
+  0% { transform: scale(1.1) translate(0, 0); }
+  100% { transform: scale(1) translate(0, 0); }
+}
+@keyframes kenBurnsPanLeft {
+  0% { transform: scale(1.08) translate(2.5%, 0); }
+  100% { transform: scale(1.08) translate(-2.5%, 0); }
+}
+@keyframes kenBurnsPanRight {
+  0% { transform: scale(1.08) translate(-2.5%, 0); }
+  100% { transform: scale(1.08) translate(2.5%, 0); }
+}
+@keyframes kenBurnsShake {
+  0%, 100% { transform: scale(1.04) translate(0, 0); }
+  12% { transform: scale(1.06) translate(-1.2%, 0.8%); }
+  25% { transform: scale(1.06) translate(1.2%, -0.8%); }
+  38% { transform: scale(1.05) translate(-0.8%, -0.5%); }
+  50% { transform: scale(1.04) translate(0.5%, 0.4%); }
+}
+
+.motion-zoom-in {
+  animation: kenBurnsZoomIn 6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.motion-zoom-out {
+  animation: kenBurnsZoomOut 6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.motion-pan-left {
+  animation: kenBurnsPanLeft 6s linear forwards;
+}
+.motion-pan-right {
+  animation: kenBurnsPanRight 6s linear forwards;
+}
+.motion-shake {
+  animation: kenBurnsShake 1.4s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-zoom-in,
+  .motion-zoom-out,
+  .motion-pan-left,
+  .motion-pan-right,
+  .motion-shake {
+    animation: none !important;
+  }
+}

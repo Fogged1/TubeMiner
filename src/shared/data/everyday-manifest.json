@@ -1,0 +1,3601 @@
+{
+  "name": "Tube Miner \u00b7 Everyday & Meme 50",
+  "version": "1.0.0",
+  "created": "2026-11-26",
+  "description": "Original block-avatar, stickman, everyday-cartoon, and surreal-mascot SVG expansion.",
+  "counts": {
+    "characters": 20,
+    "environments": 8,
+    "props": 16,
+    "effects": 6
+  },
+  "palette": {
+    "ink": "#192139",
+    "cream": "#FFF8ED",
+    "teal": "#39C8BF",
+    "gold": "#FFCA48",
+    "coral": "#FF758A",
+    "navy": "#4B65D7",
+    "lime": "#9DDE7D",
+    "purple": "#A58AF6"
+  },
+  "coordinateConvention": "SVG local top-left origin; left/right refer to screen sides. Pivots and anchors use asset viewBox units.",
+  "assets": [
+    {
+      "id": "m2-cha-01-block-rookie",
+      "slug": "01-block-rookie",
+      "title": "Block Rookie",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/01-block-rookie.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original cheerful block-avatar beginner with angular brown hair, teal top, and gold chest patch. Good for game challenges, beginner/pro comparisons, and everyday skits.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/01-block-rookie.webp",
+      "mini": "previews/mini/characters/01-block-rookie.webp"
+    },
+    {
+      "id": "m2-cha-02-block-gamer",
+      "slug": "02-block-gamer",
+      "title": "Block Gamer",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/02-block-gamer.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original chunky game avatar with a headset and hoodie details. Good for multiplayer stories, gaming reactions, and streamer comedy.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "headset"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/02-block-gamer.webp",
+      "mini": "previews/mini/characters/02-block-gamer.webp"
+    },
+    {
+      "id": "m2-cha-03-block-builder",
+      "slug": "03-block-builder",
+      "title": "Block Builder",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/03-block-builder.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A block-avatar maker with a hardhat and bright safety vest. Good for build challenges, inventions, job skits, and construction stories.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "hardhat"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/03-block-builder.webp",
+      "mini": "previews/mini/characters/03-block-builder.webp"
+    },
+    {
+      "id": "m2-cha-04-block-skater",
+      "slug": "04-block-skater",
+      "title": "Block Skater",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/04-block-skater.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original streetwear block avatar with a coral beanie and lightning graphic. Good for school-life stories, park scenes, and casual challenges.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "beanie"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/04-block-skater.webp",
+      "mini": "previews/mini/characters/04-block-skater.webp"
+    },
+    {
+      "id": "m2-cha-05-block-cyber",
+      "slug": "05-block-cyber",
+      "title": "Block Cyber",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/05-block-cyber.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A futuristic original block avatar with a visor and teal chest display. Good for upgrades, game-world transformations, and tech jokes. Visor intentionally covers the eyes.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "visor"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/05-block-cyber.webp",
+      "mini": "previews/mini/characters/05-block-cyber.webp"
+    },
+    {
+      "id": "m2-cha-06-block-explorer",
+      "slug": "06-block-explorer",
+      "title": "Block Explorer",
+      "category": "characters",
+      "family": "block-avatar",
+      "path": "assets/characters/06-block-explorer.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original block explorer with a cap and cross-body pouch. Good for quests, obstacle courses, scavenger hunts, and discovery.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "characters",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "cap"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/06-block-explorer.webp",
+      "mini": "previews/mini/characters/06-block-explorer.webp"
+    },
+    {
+      "id": "m2-cha-07-stick-classic",
+      "slug": "07-stick-classic",
+      "title": "Classic Stick Narrator",
+      "category": "characters",
+      "family": "stickman",
+      "path": "assets/characters/07-stick-classic.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A clean original black-line stick figure with expressive simple facial features. Useful for explainers, debates, visual jokes, and quick narrative sketches.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          145,
+          505
+        ],
+        "right-hand": [
+          369,
+          505
+        ],
+        "feet": [
+          256,
+          699
+        ]
+      },
+      "tags": [
+        "stickman",
+        "characters",
+        "original",
+        "vector",
+        "stick-man",
+        "meme"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          247.0,
+          467.0
+        ],
+        "right-leg": [
+          265.0,
+          467.0
+        ],
+        "left-arm": [
+          246.0,
+          337.0
+        ],
+        "left-forearm": [
+          175.0,
+          405.0
+        ],
+        "right-arm": [
+          266.0,
+          337.0
+        ],
+        "right-forearm": [
+          336.0,
+          405.0
+        ],
+        "torso": [
+          256.0,
+          400.0
+        ],
+        "head": [
+          256.0,
+          283.0
+        ],
+        "eyes": [
+          256.0,
+          190.0
+        ],
+        "brows": [
+          256.0,
+          160.0
+        ]
+      },
+      "preview": "previews/cards/characters/07-stick-classic.webp",
+      "mini": "previews/mini/characters/07-stick-classic.webp"
+    },
+    {
+      "id": "m2-cha-08-stick-confident",
+      "slug": "08-stick-confident",
+      "title": "Confident Stick",
+      "category": "characters",
+      "family": "stickman",
+      "path": "assets/characters/08-stick-confident.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A navy-line stick figure with a removable sunglasses group. Designed for confident entrances, before/after jokes, and reaction cutaways.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          145,
+          505
+        ],
+        "right-hand": [
+          369,
+          505
+        ],
+        "feet": [
+          256,
+          699
+        ]
+      },
+      "tags": [
+        "stickman",
+        "characters",
+        "original",
+        "vector",
+        "stick-man",
+        "meme"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "sunglasses"
+      ],
+      "pivots": {
+        "left-leg": [
+          247.0,
+          467.0
+        ],
+        "right-leg": [
+          265.0,
+          467.0
+        ],
+        "left-arm": [
+          246.0,
+          337.0
+        ],
+        "left-forearm": [
+          175.0,
+          405.0
+        ],
+        "right-arm": [
+          266.0,
+          337.0
+        ],
+        "right-forearm": [
+          336.0,
+          405.0
+        ],
+        "torso": [
+          256.0,
+          400.0
+        ],
+        "head": [
+          256.0,
+          283.0
+        ],
+        "eyes": [
+          256.0,
+          190.0
+        ],
+        "brows": [
+          256.0,
+          160.0
+        ]
+      },
+      "preview": "previews/cards/characters/08-stick-confident.webp",
+      "mini": "previews/mini/characters/08-stick-confident.webp"
+    },
+    {
+      "id": "m2-cha-09-stick-panicked",
+      "slug": "09-stick-panicked",
+      "title": "Panicked Stick",
+      "category": "characters",
+      "family": "stickman",
+      "path": "assets/characters/09-stick-panicked.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A stick figure with a sweat-drop group and stress accents. Designed for escalating mishaps, deadline jokes, and exaggerated reactions.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          145,
+          505
+        ],
+        "right-hand": [
+          369,
+          505
+        ],
+        "feet": [
+          256,
+          699
+        ]
+      },
+      "tags": [
+        "stickman",
+        "characters",
+        "original",
+        "vector",
+        "stick-man",
+        "meme"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "sweat"
+      ],
+      "pivots": {
+        "left-leg": [
+          247.0,
+          467.0
+        ],
+        "right-leg": [
+          265.0,
+          467.0
+        ],
+        "left-arm": [
+          246.0,
+          337.0
+        ],
+        "left-forearm": [
+          175.0,
+          405.0
+        ],
+        "right-arm": [
+          266.0,
+          337.0
+        ],
+        "right-forearm": [
+          336.0,
+          405.0
+        ],
+        "torso": [
+          256.0,
+          400.0
+        ],
+        "head": [
+          256.0,
+          283.0
+        ],
+        "eyes": [
+          256.0,
+          190.0
+        ],
+        "brows": [
+          256.0,
+          160.0
+        ]
+      },
+      "preview": "previews/cards/characters/09-stick-panicked.webp",
+      "mini": "previews/mini/characters/09-stick-panicked.webp"
+    },
+    {
+      "id": "m2-cha-10-stick-office",
+      "slug": "10-stick-office",
+      "title": "Office Stick",
+      "category": "characters",
+      "family": "stickman",
+      "path": "assets/characters/10-stick-office.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A bespectacled stick figure with a coral tie and separate briefcase. Useful for workplace skits, money stories, and relatable everyday comedy.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          145,
+          505
+        ],
+        "right-hand": [
+          369,
+          505
+        ],
+        "feet": [
+          256,
+          699
+        ]
+      },
+      "tags": [
+        "stickman",
+        "characters",
+        "original",
+        "vector",
+        "stick-man",
+        "meme"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "tie",
+        "briefcase",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "glasses"
+      ],
+      "pivots": {
+        "left-leg": [
+          247.0,
+          467.0
+        ],
+        "right-leg": [
+          265.0,
+          467.0
+        ],
+        "left-arm": [
+          246.0,
+          337.0
+        ],
+        "left-forearm": [
+          175.0,
+          405.0
+        ],
+        "right-arm": [
+          266.0,
+          337.0
+        ],
+        "right-forearm": [
+          336.0,
+          405.0
+        ],
+        "torso": [
+          256.0,
+          400.0
+        ],
+        "head": [
+          256.0,
+          283.0
+        ],
+        "eyes": [
+          256.0,
+          190.0
+        ],
+        "brows": [
+          256.0,
+          160.0
+        ]
+      },
+      "preview": "previews/cards/characters/10-stick-office.webp",
+      "mini": "previews/mini/characters/10-stick-office.webp"
+    },
+    {
+      "id": "m2-cha-11-hoodie-friend",
+      "slug": "11-hoodie-friend",
+      "title": "Hoodie Friend",
+      "category": "characters",
+      "family": "everyday-cartoon",
+      "path": "assets/characters/11-hoodie-friend.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A casual adult cartoon character with tousled hair and a teal hoodie. Good for friendship, gaming, school-life, and relatable everyday skits.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "characters",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          292.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/11-hoodie-friend.webp",
+      "mini": "previews/mini/characters/11-hoodie-friend.webp"
+    },
+    {
+      "id": "m2-cha-12-office-worker",
+      "slug": "12-office-worker",
+      "title": "Office Worker",
+      "category": "characters",
+      "family": "everyday-cartoon",
+      "path": "assets/characters/12-office-worker.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A contemporary office character with glasses, gold tie, coral jacket, and name-badge shape. Good for productivity, workplace stories, and comparison jokes.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "characters",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "glasses"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          292.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/12-office-worker.webp",
+      "mini": "previews/mini/characters/12-office-worker.webp"
+    },
+    {
+      "id": "m2-cha-13-campus-student",
+      "slug": "13-campus-student",
+      "title": "Campus Student",
+      "category": "characters",
+      "family": "everyday-cartoon",
+      "path": "assets/characters/13-campus-student.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An adult campus character with a hair bun and visible backpack straps. Good for learning, exams, everyday mishaps, and friend-group scenes.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "characters",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "hair-bun",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          292.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/13-campus-student.webp",
+      "mini": "previews/mini/characters/13-campus-student.webp"
+    },
+    {
+      "id": "m2-cha-14-streamer-creator",
+      "slug": "14-streamer-creator",
+      "title": "Streamer Creator",
+      "category": "characters",
+      "family": "everyday-cartoon",
+      "path": "assets/characters/14-streamer-creator.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original creator character with headphones, a play-shaped shirt graphic, and expressive eyes. Useful for streaming, content-creation, and reaction comedy.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          158,
+          515
+        ],
+        "right-hand": [
+          354,
+          515
+        ],
+        "feet": [
+          256,
+          705
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "characters",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "costume-detail",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "headphones"
+      ],
+      "pivots": {
+        "left-leg": [
+          222.0,
+          500.0
+        ],
+        "right-leg": [
+          296.0,
+          500.0
+        ],
+        "left-arm": [
+          180.0,
+          331.0
+        ],
+        "left-forearm": [
+          158.0,
+          427.0
+        ],
+        "right-arm": [
+          332.0,
+          331.0
+        ],
+        "right-forearm": [
+          354.0,
+          427.0
+        ],
+        "torso": [
+          256.0,
+          413.0
+        ],
+        "head": [
+          256.0,
+          292.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/14-streamer-creator.webp",
+      "mini": "previews/mini/characters/14-streamer-creator.webp"
+    },
+    {
+      "id": "m2-cha-15-toast-buddy",
+      "slug": "15-toast-buddy",
+      "title": "Toast Buddy",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/15-toast-buddy.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original walking toaster with a toast tuft, expressive eyes, and sneakers. Useful for breakfast skits, absurd everyday situations, and surreal object comedy.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "toast",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          219.0
+        ],
+        "brows": [
+          256.0,
+          189.0
+        ]
+      },
+      "preview": "previews/cards/characters/15-toast-buddy.webp",
+      "mini": "previews/mini/characters/15-toast-buddy.webp"
+    },
+    {
+      "id": "m2-cha-16-space-duck",
+      "slug": "16-space-duck",
+      "title": "Space Duck",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/16-space-duck.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original yellow duck character in a stylized open-face space helmet. Good for absurd quests, space jokes, and unexpectedly serious reactions.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "beak",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "helmet"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          194.0
+        ],
+        "brows": [
+          256.0,
+          164.0
+        ]
+      },
+      "preview": "previews/cards/characters/16-space-duck.webp",
+      "mini": "previews/mini/characters/16-space-duck.webp"
+    },
+    {
+      "id": "m2-cha-17-cactus-roommate",
+      "slug": "17-cactus-roommate",
+      "title": "Cactus Roommate",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/17-cactus-roommate.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original flower-topped cactus in a coral pot with little limbs. Useful for awkward roommate comedy, gardening jokes, and emotional contrast.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "flower"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          214.0
+        ],
+        "brows": [
+          256.0,
+          184.0
+        ]
+      },
+      "preview": "previews/cards/characters/17-cactus-roommate.webp",
+      "mini": "previews/mini/characters/17-cactus-roommate.webp"
+    },
+    {
+      "id": "m2-cha-18-antenna-potato",
+      "slug": "18-antenna-potato",
+      "title": "Antenna Potato",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/18-antenna-potato.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original antenna-wearing potato creature with oversized eyes. Designed for surreal challenges, goofy discoveries, and harmless brainrot-style sketches.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "antenna"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          175.0
+        ]
+      },
+      "preview": "previews/cards/characters/18-antenna-potato.webp",
+      "mini": "previews/mini/characters/18-antenna-potato.webp"
+    },
+    {
+      "id": "m2-cha-19-skater-capybara",
+      "slug": "19-skater-capybara",
+      "title": "Skater Capybara",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/19-skater-capybara.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original sleepy capybara with a cap and separate skateboard group. Good for deadpan reaction comedy, street scenes, and slow-versus-fast contrasts.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "nose",
+        "cap",
+        "skateboard"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          199.0
+        ],
+        "brows": [
+          256.0,
+          169.0
+        ]
+      },
+      "preview": "previews/cards/characters/19-skater-capybara.webp",
+      "mini": "previews/mini/characters/19-skater-capybara.webp"
+    },
+    {
+      "id": "m2-cha-20-pocket-robot",
+      "slug": "20-pocket-robot",
+      "title": "Pocket Robot",
+      "category": "characters",
+      "family": "surreal-mascot",
+      "path": "assets/characters/20-pocket-robot.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An original rounded robot with a simple screen panel and antenna. Useful for AI jokes, tech explainers, literal-minded sidekick comedy, and upgrade stories.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "wave",
+        "nod",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          126,
+          501
+        ],
+        "right-hand": [
+          386,
+          501
+        ],
+        "feet": [
+          256,
+          687
+        ]
+      },
+      "tags": [
+        "surreal-mascot",
+        "characters",
+        "original",
+        "vector",
+        "brainrot",
+        "absurd",
+        "comedy"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "torso",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "antenna",
+        "ear-bolts"
+      ],
+      "pivots": {
+        "left-leg": [
+          211.0,
+          495.0
+        ],
+        "right-leg": [
+          274.0,
+          495.0
+        ],
+        "left-arm": [
+          177.0,
+          337.0
+        ],
+        "left-forearm": [
+          126.0,
+          409.0
+        ],
+        "right-arm": [
+          335.0,
+          337.0
+        ],
+        "right-forearm": [
+          386.0,
+          409.0
+        ],
+        "torso": [
+          256.0,
+          415.0
+        ],
+        "head": [
+          256.0,
+          313.0
+        ],
+        "eyes": [
+          256.0,
+          196.0
+        ],
+        "brows": [
+          256.0,
+          166.0
+        ]
+      },
+      "preview": "previews/cards/characters/20-pocket-robot.webp",
+      "mini": "previews/mini/characters/20-pocket-robot.webp"
+    },
+    {
+      "id": "m2-env-01-gaming-bedroom",
+      "slug": "01-gaming-bedroom",
+      "title": "Gaming Bedroom",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/01-gaming-bedroom.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A modern gaming bedroom with streaming desk, monitor, bed, and window. Useful for online-friend skits, creator routines, and gaming reactions.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/01-gaming-bedroom.webp",
+      "mini": "previews/mini/environments/01-gaming-bedroom.webp"
+    },
+    {
+      "id": "m2-env-02-classroom",
+      "slug": "02-classroom",
+      "title": "Classroom",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/02-classroom.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A clear classroom stage with two desks and an illustrative board. Use for school-life stories, quizzes, learning, and expectation-versus-reality scenes.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/02-classroom.webp",
+      "mini": "previews/mini/environments/02-classroom.webp"
+    },
+    {
+      "id": "m2-env-03-open-office",
+      "slug": "03-open-office",
+      "title": "Open Office",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/03-open-office.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A contemporary office with two workstations and a clear central acting area. Good for job skits, deadlines, and productivity explanations.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/03-open-office.webp",
+      "mini": "previews/mini/environments/03-open-office.webp"
+    },
+    {
+      "id": "m2-env-04-mini-market",
+      "slug": "04-mini-market",
+      "title": "Mini Market",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/04-mini-market.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A bright grocery aisle with a central walkway. Good for shopping jokes, money choices, surreal product encounters, and everyday stories.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/04-mini-market.webp",
+      "mini": "previews/mini/environments/04-mini-market.webp"
+    },
+    {
+      "id": "m2-env-05-neighborhood-park",
+      "slug": "05-neighborhood-park",
+      "title": "Neighborhood Park",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/05-neighborhood-park.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A friendly park with trees, a bench, and a curved path. Good for friend-group scenes, skating, outdoor mishaps, and mascot encounters.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/05-neighborhood-park.webp",
+      "mini": "previews/mini/environments/05-neighborhood-park.webp"
+    },
+    {
+      "id": "m2-env-06-colorful-sidewalk",
+      "slug": "06-colorful-sidewalk",
+      "title": "Colorful Sidewalk",
+      "category": "environments",
+      "family": "everyday-cartoon",
+      "path": "assets/environments/06-colorful-sidewalk.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A colorful modern street with open pavement and distinct building silhouettes. Good for everyday encounters and fast visual-comedy scenes.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "everyday-cartoon",
+        "environments",
+        "original",
+        "vector",
+        "everyday",
+        "skit"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/06-colorful-sidewalk.webp",
+      "mini": "previews/mini/environments/06-colorful-sidewalk.webp"
+    },
+    {
+      "id": "m2-env-07-block-game-lobby",
+      "slug": "07-block-game-lobby",
+      "title": "Block Game Lobby",
+      "category": "environments",
+      "family": "block-avatar",
+      "path": "assets/environments/07-block-game-lobby.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "An original modular block-game lobby with platforms and a portal-like doorway. Designed for block-avatar challenges and game-story intros. Not a game screenshot.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "environments",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/07-block-game-lobby.webp",
+      "mini": "previews/mini/environments/07-block-game-lobby.webp"
+    },
+    {
+      "id": "m2-env-08-neon-challenge-arena",
+      "slug": "08-neon-challenge-arena",
+      "title": "Neon Challenge Arena",
+      "category": "environments",
+      "family": "block-avatar",
+      "path": "assets/environments/08-neon-challenge-arena.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A clean original neon arena with platforms and a central challenge space. Good for upgrade battles, score reveals, and obstacle-course stories.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal"
+      ],
+      "anchors": {
+        "character-left": [
+          500,
+          800
+        ],
+        "character-right": [
+          1100,
+          800
+        ],
+        "horizon": [
+          800,
+          630
+        ]
+      },
+      "tags": [
+        "block-avatar",
+        "environments",
+        "original",
+        "vector",
+        "roblox-inspired",
+        "gaming"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/08-neon-challenge-arena.webp",
+      "mini": "previews/mini/environments/08-neon-challenge-arena.webp"
+    },
+    {
+      "id": "m2-pro-01-game-controller",
+      "slug": "01-game-controller",
+      "title": "Game Controller",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/01-game-controller.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generic game controller with independent buttons, D-pad, and sticks. Useful for gaming stories and reaction skits.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "body",
+        "d-pad",
+        "buttons",
+        "sticks"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/01-game-controller.webp",
+      "mini": "previews/mini/props/01-game-controller.webp"
+    },
+    {
+      "id": "m2-pro-02-gaming-headset",
+      "slug": "02-gaming-headset",
+      "title": "Gaming Headset",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/02-gaming-headset.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A bright gaming headset with separate band, earcups, and microphone boom.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "band",
+        "earcups",
+        "microphone"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/02-gaming-headset.webp",
+      "mini": "previews/mini/props/02-gaming-headset.webp"
+    },
+    {
+      "id": "m2-pro-03-smartphone",
+      "slug": "03-smartphone",
+      "title": "Notification Phone",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/03-smartphone.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generic smartphone with a separate notification card, screen, and app blocks. No actual app branding.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "body",
+        "screen",
+        "notification",
+        "apps"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/03-smartphone.webp",
+      "mini": "previews/mini/props/03-smartphone.webp"
+    },
+    {
+      "id": "m2-pro-04-streaming-microphone",
+      "slug": "04-streaming-microphone",
+      "title": "Streaming Microphone",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/04-streaming-microphone.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An original desk microphone with separate stand and microphone body. Useful for creator, podcast, and voiceover scenes.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "stand",
+        "mic"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/04-streaming-microphone.webp",
+      "mini": "previews/mini/props/04-streaming-microphone.webp"
+    },
+    {
+      "id": "m2-pro-05-open-laptop",
+      "slug": "05-open-laptop",
+      "title": "Open Laptop",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/05-open-laptop.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generic creator laptop with separate screen and keyboard groups. The screen can be tilted symbolically.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "screen",
+        "keyboard"
+      ],
+      "pivots": {
+        "screen": [
+          256.0,
+          330.0
+        ]
+      },
+      "preview": "previews/cards/props/05-open-laptop.webp",
+      "mini": "previews/mini/props/05-open-laptop.webp"
+    },
+    {
+      "id": "m2-pro-06-pizza-slice",
+      "slug": "06-pizza-slice",
+      "title": "Pizza Slice",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/06-pizza-slice.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An expressive oversized pizza slice for everyday comedy, food debates, and reward scenes.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "slice",
+        "crust",
+        "toppings"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/06-pizza-slice.webp",
+      "mini": "previews/mini/props/06-pizza-slice.webp"
+    },
+    {
+      "id": "m2-pro-07-takeaway-drink",
+      "slug": "07-takeaway-drink",
+      "title": "Takeaway Drink",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/07-takeaway-drink.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generic colorful takeaway drink with separate straw, lid, cup, and badge.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "cup",
+        "lid",
+        "straw",
+        "badge"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/07-takeaway-drink.webp",
+      "mini": "previews/mini/props/07-takeaway-drink.webp"
+    },
+    {
+      "id": "m2-pro-08-skateboard",
+      "slug": "08-skateboard",
+      "title": "Skateboard",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/08-skateboard.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A cartoon skateboard with separate deck and wheel group. Useful for skating scenes and mascot entrances.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "deck",
+        "wheels"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/08-skateboard.webp",
+      "mini": "previews/mini/props/08-skateboard.webp"
+    },
+    {
+      "id": "m2-pro-09-alarm-clock",
+      "slug": "09-alarm-clock",
+      "title": "Alarm Clock",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/09-alarm-clock.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A ringing-style alarm clock with independent hands and bells for deadlines and wake-up jokes.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "feet",
+        "bells",
+        "clock",
+        "hands"
+      ],
+      "pivots": {
+        "hands": [
+          256.0,
+          272.0
+        ]
+      },
+      "preview": "previews/cards/props/09-alarm-clock.webp",
+      "mini": "previews/mini/props/09-alarm-clock.webp"
+    },
+    {
+      "id": "m2-pro-10-school-backpack",
+      "slug": "10-school-backpack",
+      "title": "School Backpack",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/10-school-backpack.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A modern backpack with separate pocket and straps. Useful for campus, travel, and daily-routine stories.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "straps",
+        "body",
+        "pocket",
+        "badge"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/10-school-backpack.webp",
+      "mini": "previews/mini/props/10-school-backpack.webp"
+    },
+    {
+      "id": "m2-pro-11-winner-trophy",
+      "slug": "11-winner-trophy",
+      "title": "Winner Trophy",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/11-winner-trophy.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A star trophy for wins, rankings, transformations, and exaggerated achievement reveals.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "handles",
+        "cup",
+        "base",
+        "star"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/11-winner-trophy.webp",
+      "mini": "previews/mini/props/11-winner-trophy.webp"
+    },
+    {
+      "id": "m2-pro-12-surprise-gift",
+      "slug": "12-surprise-gift",
+      "title": "Surprise Gift",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/12-surprise-gift.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A surprise gift with separate lid, box, ribbon, and bow. Useful for reveals and expectation-reversal jokes.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "box",
+        "lid",
+        "bow"
+      ],
+      "pivots": {
+        "lid": [
+          256.0,
+          215.0
+        ]
+      },
+      "preview": "previews/cards/props/12-surprise-gift.webp",
+      "mini": "previews/mini/props/12-surprise-gift.webp"
+    },
+    {
+      "id": "m2-pro-13-shopping-bag",
+      "slug": "13-shopping-bag",
+      "title": "Shopping Bag",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/13-shopping-bag.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generic shopping bag for purchase decisions, shopping hauls, and everyday encounters.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "handles",
+        "bag",
+        "badge"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/13-shopping-bag.webp",
+      "mini": "previews/mini/props/13-shopping-bag.webp"
+    },
+    {
+      "id": "m2-pro-14-gaming-chair",
+      "slug": "14-gaming-chair",
+      "title": "Gaming Chair",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/14-gaming-chair.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A stylized gaming chair with separate seat/body and base. A seated character requires additional authored pose geometry.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "base",
+        "chair",
+        "cushion"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/14-gaming-chair.webp",
+      "mini": "previews/mini/props/14-gaming-chair.webp"
+    },
+    {
+      "id": "m2-pro-15-big-red-button",
+      "slug": "15-big-red-button",
+      "title": "Big Red Button",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/15-big-red-button.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An exaggerated red button with a separately pressable top. Good for choices, absurd consequences, and instant-reversal jokes.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "base",
+        "button"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/15-big-red-button.webp",
+      "mini": "previews/mini/props/15-big-red-button.webp"
+    },
+    {
+      "id": "m2-pro-16-mystery-cube",
+      "slug": "16-mystery-cube",
+      "title": "Mystery Cube",
+      "category": "props",
+      "family": "pop-cartoon",
+      "path": "assets/props/16-mystery-cube.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An original mystery reward cube with a removable question mark. Useful for game rewards, challenges, and surprise-object reveals.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "pop-cartoon",
+        "props",
+        "original",
+        "vector"
+      ],
+      "parts": [
+        "asset-root",
+        "cube",
+        "question"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/16-mystery-cube.webp",
+      "mini": "previews/mini/props/16-mystery-cube.webp"
+    },
+    {
+      "id": "m2-eff-01-reaction-burst",
+      "slug": "01-reaction-burst",
+      "title": "Reaction Burst",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/01-reaction-burst.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A bold exclamation reaction burst with separate rays and center. Use for one meaningful shock beat.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "rays",
+        "center"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/01-reaction-burst.webp",
+      "mini": "previews/mini/effects/01-reaction-burst.webp"
+    },
+    {
+      "id": "m2-eff-02-action-speedlines",
+      "slug": "02-action-speedlines",
+      "title": "Action Speedlines",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/02-action-speedlines.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "Transparent horizontal speed lines with a clear central action area. Useful for quick entrances, chases, and exaggerated action.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "speedlines"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/02-action-speedlines.webp",
+      "mini": "previews/mini/effects/02-action-speedlines.webp"
+    },
+    {
+      "id": "m2-eff-03-sweat-drop",
+      "slug": "03-sweat-drop",
+      "title": "Sweat Drop",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/03-sweat-drop.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An oversized sweat drop for anxiety, awkwardness, and comic pressure. Reposition beside a character head.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "drop"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/03-sweat-drop.webp",
+      "mini": "previews/mini/effects/03-sweat-drop.webp"
+    },
+    {
+      "id": "m2-eff-04-impact-star",
+      "slug": "04-impact-star",
+      "title": "Impact Star",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/04-impact-star.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A layered comic impact star for a collision, punchline, or payoff. This is a graphic accent, not simulated physical impact.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "star"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/04-impact-star.webp",
+      "mini": "previews/mini/effects/04-impact-star.webp"
+    },
+    {
+      "id": "m2-eff-05-choice-cards",
+      "slug": "05-choice-cards",
+      "title": "Choice Cards",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/05-choice-cards.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "Two expressive choice cards for A/B scenarios, decisions, and before/after framing. Add exact labels in the compositor.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "left-choice",
+        "right-choice"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/05-choice-cards.webp",
+      "mini": "previews/mini/effects/05-choice-cards.webp"
+    },
+    {
+      "id": "m2-eff-06-level-up-badge",
+      "slug": "06-level-up-badge",
+      "title": "Level-Up Badge",
+      "category": "effects",
+      "family": "reaction-effect",
+      "path": "assets/effects/06-level-up-badge.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An original upward-arrow badge for upgrades and milestone reveals. Avoid implying actual platform rewards or official game branding.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "reaction-effect",
+        "effects",
+        "original",
+        "vector",
+        "vfx",
+        "reaction"
+      ],
+      "parts": [
+        "asset-root",
+        "badge",
+        "arrow"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/effects/06-level-up-badge.webp",
+      "mini": "previews/mini/effects/06-level-up-badge.webp"
+    }
+  ]
+}

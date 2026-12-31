@@ -1,0 +1,35 @@
+name: Deploy Supabase migrations (opt-in)
+on:
+  workflow_dispatch:
+    inputs:
+      project_ref:
+        description: Confirm the exact destination Supabase project ref
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: vars.ENABLE_SUPABASE_DEPLOY == 'true'
+    runs-on: ubuntu-latest
+    environment: supabase-deploy
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      CONFIRM_REF: ${{ inputs.project_ref }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Verify destination and deploy
+        run: |
+          set -eu
+          test -n "$SUPABASE_ACCESS_TOKEN"
+          test -n "$SUPABASE_DB_PASSWORD"
+          test "$SUPABASE_PROJECT_REF" = "$CONFIRM_REF"
+          printf '%s' "$CONFIRM_REF" | grep -Eq '^[a-z]{20}$'
+          test -f supabase/config.toml || supabase init
+          supabase link --project-ref "$CONFIRM_REF"
+          supabase db push --yes

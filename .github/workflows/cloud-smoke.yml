@@ -1,0 +1,42 @@
+name: Disposable Supabase installation test
+on:
+  push:
+    branches: [feat/self-hosted-open-source]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  fresh-install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.5'
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - run: bun install --frozen-lockfile
+      - name: Initialize an isolated local Supabase
+        run: |
+          set -eu
+          test -f supabase/config.toml || supabase init
+          supabase start
+          supabase db reset --local
+      - name: Verify schema and authenticated cloud mode
+        run: |
+          set -eu
+          supabase status -o env > "$RUNNER_TEMP/local-supabase.env"
+          set -a
+          source "$RUNNER_TEMP/local-supabase.env"
+          set +a
+          case "$DB_URL" in postgresql://*127.0.0.1:*|postgresql://*localhost:*) ;; *) echo "Not a local database"; exit 1;; esac
+          psql "$DB_URL" -v ON_ERROR_STOP=1 -f supabase/setup-security.sql
+          ./node_modules/.bin/tsx tests/cloud-smoke.ts
+      - name: Shutdown ephemeral Supabase
+        if: always()
+        run: supabase stop --no-backup

@@ -1,0 +1,21 @@
+services:
+  studio:
+    build:
+      context: .
+      args:
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY:-}
+        VITE_ENABLE_EDGE_RUNNER: ${VITE_ENABLE_EDGE_RUNNER:-false}
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      STUDIO_BIND_HOST: 0.0.0.0
+      STUDIO_DATA_DIR: /app/data
+    ports:
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      - studio-data:/app/data
+    restart: unless-stopped
+volumes:
+  studio-data:

@@ -1,0 +1,8 @@
+{
+  "name": "Tube Miner",
+  "description": "Self-hosted AI-assisted video production studio for illustrated, vector and chronological stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

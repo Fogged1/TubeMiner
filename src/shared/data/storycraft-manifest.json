@@ -1,0 +1,2831 @@
+{
+  "name": "Tube Miner \u00b7 Storycraft 50",
+  "version": "1.0.0",
+  "created": "2026-11-26",
+  "description": "Original flat outlined SVG library for narrated stories and informational videos.",
+  "counts": {
+    "characters": 8,
+    "environments": 8,
+    "props": 24,
+    "graphics": 10
+  },
+  "palette": {
+    "ink": "#263735",
+    "cream": "#F6EEDB",
+    "teal": "#357B78",
+    "gold": "#EBA94D",
+    "coral": "#CF7257",
+    "navy": "#405A6B",
+    "sage": "#91A987"
+  },
+  "coordinateConvention": "SVG top-left origin, +x right, +y down; pivot and anchor values in asset viewBox units. Left and right refer to screen sides.",
+  "assets": [
+    {
+      "id": "cha-01-narrator-teal",
+      "slug": "01-narrator-teal",
+      "title": "Narrator \u00b7 Teal",
+      "category": "characters",
+      "path": "assets/characters/01-narrator-teal.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An approachable contemporary narrator in a teal jacket, cream shirt, and dark trousers. Use for introductions, reactions, and visual essays.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/01-narrator-teal.webp",
+      "mini": "previews/mini/characters/01-narrator-teal.webp"
+    },
+    {
+      "id": "cha-02-merchant-ochre",
+      "slug": "02-merchant-ochre",
+      "title": "Merchant \u00b7 Ochre",
+      "category": "characters",
+      "path": "assets/characters/02-merchant-ochre.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A historical-market storyteller in an ochre robe and simple headwear. Original generic character, suitable for trade and moral-story scenes.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/02-merchant-ochre.webp",
+      "mini": "previews/mini/characters/02-merchant-ochre.webp"
+    },
+    {
+      "id": "cha-03-traveler-navy",
+      "slug": "03-traveler-navy",
+      "title": "Traveler \u00b7 Navy",
+      "category": "characters",
+      "path": "assets/characters/03-traveler-navy.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A traveler with navy clothing, a simple cloth cap, and a mustard satchel. Suitable for journeys, discovery, and historical stories.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "satchel-strap",
+        "satchel"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/03-traveler-navy.webp",
+      "mini": "previews/mini/characters/03-traveler-navy.webp"
+    },
+    {
+      "id": "cha-04-scholar-ivory",
+      "slug": "04-scholar-ivory",
+      "title": "Scholar \u00b7 Ivory",
+      "category": "characters",
+      "path": "assets/characters/04-scholar-ivory.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A bespectacled scholar in ivory layered clothing. Suitable for teaching, research, libraries, and reflective narration.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "glasses"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/04-scholar-ivory.webp",
+      "mini": "previews/mini/characters/04-scholar-ivory.webp"
+    },
+    {
+      "id": "cha-05-elder-sage",
+      "slug": "05-elder-sage",
+      "title": "Elder \u00b7 Sage",
+      "category": "characters",
+      "path": "assets/characters/05-elder-sage.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "An elder with gray facial hair and sage clothing. Designed for conversation and wisdom-story roles without representing a named historical person.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/05-elder-sage.webp",
+      "mini": "previews/mini/characters/05-elder-sage.webp"
+    },
+    {
+      "id": "cha-06-presenter-coral",
+      "slug": "06-presenter-coral",
+      "title": "Presenter \u00b7 Coral",
+      "category": "characters",
+      "path": "assets/characters/06-presenter-coral.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A contemporary presenter with dark shoulder-length hair and coral clothing. Suitable for everyday explanations, conversation, and reactions.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/06-presenter-coral.webp",
+      "mini": "previews/mini/characters/06-presenter-coral.webp"
+    },
+    {
+      "id": "cha-07-researcher-plum",
+      "slug": "07-researcher-plum",
+      "title": "Researcher \u00b7 Plum",
+      "category": "characters",
+      "path": "assets/characters/07-researcher-plum.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A contemporary researcher with glasses and a plum jacket. Suitable for evidence-led explainers, science, and analytical stories.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised",
+        "glasses"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/07-researcher-plum.webp",
+      "mini": "previews/mini/characters/07-researcher-plum.webp"
+    },
+    {
+      "id": "cha-08-apprentice-mint",
+      "slug": "08-apprentice-mint",
+      "title": "Apprentice \u00b7 Mint",
+      "category": "characters",
+      "path": "assets/characters/08-apprentice-mint.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "description": "A youthful adult apprentice in mint clothing. Suitable for learning scenes, reactions, and paired dialogue. Not a child-specific rig.",
+      "actions": [
+        "idle",
+        "blink",
+        "talk",
+        "nod",
+        "wave",
+        "gesture",
+        "walk-in-place",
+        "expression"
+      ],
+      "anchors": {
+        "left-hand": [
+          151,
+          503
+        ],
+        "right-hand": [
+          361,
+          503
+        ],
+        "feet": [
+          256,
+          708
+        ],
+        "head": [
+          256,
+          185
+        ]
+      },
+      "tags": [
+        "rig",
+        "front-view",
+        "cutout",
+        "narration"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "left-leg",
+        "right-leg",
+        "torso",
+        "left-arm",
+        "left-forearm",
+        "right-arm",
+        "right-forearm",
+        "neck",
+        "head",
+        "eyes",
+        "brows",
+        "mouth-neutral",
+        "mouth-happy",
+        "mouth-sad",
+        "mouth-concerned",
+        "mouth-talk",
+        "mouth-surprised"
+      ],
+      "pivots": {
+        "left-leg": [
+          236.0,
+          500.0
+        ],
+        "right-leg": [
+          304.0,
+          500.0
+        ],
+        "torso": [
+          256.0,
+          420.0
+        ],
+        "left-arm": [
+          178.0,
+          327.0
+        ],
+        "left-forearm": [
+          148.0,
+          422.0
+        ],
+        "right-arm": [
+          334.0,
+          327.0
+        ],
+        "right-forearm": [
+          364.0,
+          422.0
+        ],
+        "head": [
+          256.0,
+          287.0
+        ],
+        "eyes": [
+          256.0,
+          205.0
+        ],
+        "brows": [
+          256.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/characters/08-apprentice-mint.webp",
+      "mini": "previews/mini/characters/08-apprentice-mint.webp"
+    },
+    {
+      "id": "env-01-sunlit-courtyard",
+      "slug": "01-sunlit-courtyard",
+      "title": "Sunlit Courtyard",
+      "category": "environments",
+      "path": "assets/environments/01-sunlit-courtyard.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "Warm courtyard with an arched doorway, palm, and open central staging area. Useful for two-person stories and prop handoffs.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/01-sunlit-courtyard.webp",
+      "mini": "previews/mini/environments/01-sunlit-courtyard.webp"
+    },
+    {
+      "id": "env-02-market-stalls",
+      "slug": "02-market-stalls",
+      "title": "Market Stalls",
+      "category": "environments",
+      "path": "assets/environments/02-market-stalls.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "Two market stalls framing an open central lane. A useful reusable location for trade, generosity, decision, and comparison scenes.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/02-market-stalls.webp",
+      "mini": "previews/mini/environments/02-market-stalls.webp"
+    },
+    {
+      "id": "env-03-desert-road",
+      "slug": "03-desert-road",
+      "title": "Desert Road",
+      "category": "environments",
+      "path": "assets/environments/03-desert-road.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "Layered dunes, palm silhouettes, and a winding road. Designed for travel, change of scene, scale reveals, and journey narration.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/03-desert-road.webp",
+      "mini": "previews/mini/environments/03-desert-road.webp"
+    },
+    {
+      "id": "env-04-reading-library",
+      "slug": "04-reading-library",
+      "title": "Reading Library",
+      "category": "environments",
+      "path": "assets/environments/04-reading-library.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A balanced library with bookshelves and a central arched window. Useful for research, teaching, study, and knowledge scenes.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/04-reading-library.webp",
+      "mini": "previews/mini/environments/04-reading-library.webp"
+    },
+    {
+      "id": "env-05-village-interior",
+      "slug": "05-village-interior",
+      "title": "Village Interior",
+      "category": "environments",
+      "path": "assets/environments/05-village-interior.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A warm room with storage cabinet, simple bench, cushions, and a rug. A flexible interior for family conversations and reflective stories.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/05-village-interior.webp",
+      "mini": "previews/mini/environments/05-village-interior.webp"
+    },
+    {
+      "id": "env-06-neighborhood-street",
+      "slug": "06-neighborhood-street",
+      "title": "Neighborhood Street",
+      "category": "environments",
+      "path": "assets/environments/06-neighborhood-street.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A contemporary neighborhood with simple shopfront, clear pavement, and road. Useful for everyday explainers, social stories, and object histories.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/06-neighborhood-street.webp",
+      "mini": "previews/mini/environments/06-neighborhood-street.webp"
+    },
+    {
+      "id": "env-07-woodland-path",
+      "slug": "07-woodland-path",
+      "title": "Woodland Path",
+      "category": "environments",
+      "path": "assets/environments/07-woodland-path.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A woodland path with foreground shrubs and distant foliage. Suitable for journeys, discovery, nature stories, and quiet emotional scenes.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          530,
+          800
+        ],
+        "character-right": [
+          1050,
+          800
+        ],
+        "horizon": [
+          800,
+          560
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/07-woodland-path.webp",
+      "mini": "previews/mini/environments/07-woodland-path.webp"
+    },
+    {
+      "id": "env-08-riverside",
+      "slug": "08-riverside",
+      "title": "Riverside",
+      "category": "environments",
+      "path": "assets/environments/08-riverside.svg",
+      "viewBox": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "description": "A calm river framed by two banks, layered hills, and reflective water marks. Useful for nature, travel, decision, and reflective storytelling.",
+      "actions": [
+        "camera-pan",
+        "parallax",
+        "reveal",
+        "lighting-overlay"
+      ],
+      "anchors": {
+        "character-left": [
+          360,
+          790
+        ],
+        "character-right": [
+          1240,
+          790
+        ],
+        "water": [
+          800,
+          740
+        ]
+      },
+      "tags": [
+        "background",
+        "wide",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "sky",
+        "distant",
+        "midground",
+        "ground"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/environments/08-riverside.webp",
+      "mini": "previews/mini/environments/08-riverside.webp"
+    },
+    {
+      "id": "pro-01-bound-book",
+      "slug": "01-bound-book",
+      "title": "Bound Book",
+      "category": "props",
+      "path": "assets/props/01-bound-book.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A closed teal book with separate cover, pages, spine, and decorative marks. No generated text.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "grip": [
+          256,
+          280
+        ],
+        "spine": [
+          160,
+          250
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "cover",
+        "pages",
+        "spine",
+        "cover-detail"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/01-bound-book.webp",
+      "mini": "previews/mini/props/01-bound-book.webp"
+    },
+    {
+      "id": "pro-02-open-scroll",
+      "slug": "02-open-scroll",
+      "title": "Open Scroll",
+      "category": "props",
+      "path": "assets/props/02-open-scroll.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An open parchment scroll with independent rolls and nonverbal writing marks. Use as a knowledge object; replace marks with compositor text for exact quotations.",
+      "actions": [
+        "enter",
+        "reveal-writing",
+        "tilt"
+      ],
+      "anchors": {
+        "left-grip": [
+          120,
+          258
+        ],
+        "right-grip": [
+          391,
+          258
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "paper",
+        "left-roll",
+        "right-roll",
+        "writing"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/02-open-scroll.webp",
+      "mini": "previews/mini/props/02-open-scroll.webp"
+    },
+    {
+      "id": "pro-03-serving-bowl",
+      "slug": "03-serving-bowl",
+      "title": "Serving Bowl",
+      "category": "props",
+      "path": "assets/props/03-serving-bowl.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A generous serving bowl with removable contents, bowl body, and foreground rim. Hide contents for an empty state.",
+      "actions": [
+        "enter",
+        "tilt",
+        "empty-contents"
+      ],
+      "anchors": {
+        "grip-left": [
+          112,
+          267
+        ],
+        "grip-right": [
+          400,
+          267
+        ],
+        "contents": [
+          256,
+          240
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "bowl",
+        "contents",
+        "rim"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/03-serving-bowl.webp",
+      "mini": "previews/mini/props/03-serving-bowl.webp"
+    },
+    {
+      "id": "pro-04-coin-stacks",
+      "slug": "04-coin-stacks",
+      "title": "Coin Stacks",
+      "category": "props",
+      "path": "assets/props/04-coin-stacks.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "Three independent coin stacks for money, trade, growth, and comparison. Each stack is a separate group.",
+      "actions": [
+        "enter",
+        "stack-reveal",
+        "emphasize"
+      ],
+      "anchors": {
+        "stack-1": [
+          160,
+          320
+        ],
+        "stack-2": [
+          256,
+          286
+        ],
+        "stack-3": [
+          350,
+          337
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "coin-stack-1",
+        "coin-stack-2",
+        "coin-stack-3"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/04-coin-stacks.webp",
+      "mini": "previews/mini/props/04-coin-stacks.webp"
+    },
+    {
+      "id": "pro-05-drawstring-pouch",
+      "slug": "05-drawstring-pouch",
+      "title": "Drawstring Pouch",
+      "category": "props",
+      "path": "assets/props/05-drawstring-pouch.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A cloth pouch with a separate tie and crease accents. Suitable for exchange, resources, travel, and symbolic stakes.",
+      "actions": [
+        "enter",
+        "sway",
+        "tilt"
+      ],
+      "anchors": {
+        "handle": [
+          256,
+          185
+        ],
+        "grip": [
+          256,
+          245
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "bag",
+        "tie",
+        "crease"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/05-drawstring-pouch.webp",
+      "mini": "previews/mini/props/05-drawstring-pouch.webp"
+    },
+    {
+      "id": "pro-06-travel-lantern",
+      "slug": "06-travel-lantern",
+      "title": "Travel Lantern",
+      "category": "props",
+      "path": "assets/props/06-travel-lantern.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A lantern with separate handle, frame, glass, and flame for controlled flicker.",
+      "actions": [
+        "enter",
+        "sway",
+        "flicker"
+      ],
+      "anchors": {
+        "handle": [
+          256,
+          92
+        ],
+        "flame": [
+          256,
+          280
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "handle",
+        "frame",
+        "glass",
+        "flame"
+      ],
+      "pivots": {
+        "handle": [
+          256.0,
+          143.0
+        ]
+      },
+      "preview": "previews/cards/props/06-travel-lantern.webp",
+      "mini": "previews/mini/props/06-travel-lantern.webp"
+    },
+    {
+      "id": "pro-07-clay-jar",
+      "slug": "07-clay-jar",
+      "title": "Clay Jar",
+      "category": "props",
+      "path": "assets/props/07-clay-jar.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A terracotta storage jar with removable lid and a simple decorative band.",
+      "actions": [
+        "enter",
+        "lift-lid",
+        "tilt"
+      ],
+      "anchors": {
+        "lid": [
+          256,
+          106
+        ],
+        "grip": [
+          256,
+          250
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "body",
+        "pattern",
+        "lid"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/07-clay-jar.webp",
+      "mini": "previews/mini/props/07-clay-jar.webp"
+    },
+    {
+      "id": "pro-08-woven-basket",
+      "slug": "08-woven-basket",
+      "title": "Woven Basket",
+      "category": "props",
+      "path": "assets/props/08-woven-basket.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A woven basket with separate handle and body. Designed for carrying, giving, gathering, and resource stories.",
+      "actions": [
+        "enter",
+        "sway",
+        "tilt"
+      ],
+      "anchors": {
+        "handle": [
+          256,
+          90
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "handle",
+        "body",
+        "weave",
+        "rim"
+      ],
+      "pivots": {
+        "handle": [
+          256.0,
+          244.0
+        ]
+      },
+      "preview": "previews/cards/props/08-woven-basket.webp",
+      "mini": "previews/mini/props/08-woven-basket.webp"
+    },
+    {
+      "id": "pro-09-brass-key",
+      "slug": "09-brass-key",
+      "title": "Brass Key",
+      "category": "props",
+      "path": "assets/props/09-brass-key.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A stylized brass key, useful for access, discovery, solutions, and locked-object stories.",
+      "actions": [
+        "enter",
+        "rotate",
+        "emphasize"
+      ],
+      "anchors": {
+        "grip": [
+          183,
+          170
+        ],
+        "tip": [
+          355,
+          359
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "key"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/09-brass-key.webp",
+      "mini": "previews/mini/props/09-brass-key.webp"
+    },
+    {
+      "id": "pro-10-treasure-chest",
+      "slug": "10-treasure-chest",
+      "title": "Treasure Chest",
+      "category": "props",
+      "path": "assets/props/10-treasure-chest.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A wooden chest with separate body, hinged lid, and latch. Opening is a stylized lid rotation, not a perspective-correct 3D simulation.",
+      "actions": [
+        "enter",
+        "open-lid",
+        "close-lid"
+      ],
+      "anchors": {
+        "hinge": [
+          256,
+          251
+        ],
+        "grip": [
+          256,
+          300
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "body",
+        "lid",
+        "latch"
+      ],
+      "pivots": {
+        "lid": [
+          256.0,
+          251.0
+        ]
+      },
+      "preview": "previews/cards/props/10-treasure-chest.webp",
+      "mini": "previews/mini/props/10-treasure-chest.webp"
+    },
+    {
+      "id": "pro-11-wooden-table",
+      "slug": "11-wooden-table",
+      "title": "Wooden Table",
+      "category": "props",
+      "path": "assets/props/11-wooden-table.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A sturdy wooden table with broad top surface and separate legs. Characters can stand behind it using explicit z-order.",
+      "actions": [
+        "enter",
+        "emphasize"
+      ],
+      "anchors": {
+        "surface": [
+          256,
+          215
+        ],
+        "left-surface": [
+          145,
+          215
+        ],
+        "right-surface": [
+          367,
+          215
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "legs",
+        "top",
+        "grain"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/11-wooden-table.webp",
+      "mini": "previews/mini/props/11-wooden-table.webp"
+    },
+    {
+      "id": "pro-12-wooden-bench",
+      "slug": "12-wooden-bench",
+      "title": "Wooden Bench",
+      "category": "props",
+      "path": "assets/props/12-wooden-bench.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A simple bench for seated conversations. Requires a separately authored seated character pose for convincing use.",
+      "actions": [
+        "enter"
+      ],
+      "anchors": {
+        "seat-left": [
+          185,
+          297
+        ],
+        "seat-right": [
+          327,
+          297
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "legs",
+        "back",
+        "seat"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/12-wooden-bench.webp",
+      "mini": "previews/mini/props/12-wooden-bench.webp"
+    },
+    {
+      "id": "pro-13-palm-tree",
+      "slug": "13-palm-tree",
+      "title": "Palm Tree",
+      "category": "props",
+      "path": "assets/props/13-palm-tree.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A broad palm with separate trunk and canopy. Suitable for environment dressing and gentle canopy movement.",
+      "actions": [
+        "enter",
+        "canopy-sway"
+      ],
+      "anchors": {
+        "base": [
+          243,
+          442
+        ],
+        "canopy": [
+          260,
+          174
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "trunk",
+        "canopy"
+      ],
+      "pivots": {
+        "canopy": [
+          260.0,
+          174.0
+        ]
+      },
+      "preview": "previews/cards/props/13-palm-tree.webp",
+      "mini": "previews/mini/props/13-palm-tree.webp"
+    },
+    {
+      "id": "pro-14-broadleaf-tree",
+      "slug": "14-broadleaf-tree",
+      "title": "Broadleaf Tree",
+      "category": "props",
+      "path": "assets/props/14-broadleaf-tree.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A leafy tree with broad canopy and exposed branching trunk. Useful for nature, gardens, and layered environments.",
+      "actions": [
+        "enter",
+        "canopy-sway"
+      ],
+      "anchors": {
+        "base": [
+          244,
+          444
+        ],
+        "canopy": [
+          256,
+          200
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "trunk",
+        "canopy"
+      ],
+      "pivots": {
+        "canopy": [
+          256.0,
+          200.0
+        ]
+      },
+      "preview": "previews/cards/props/14-broadleaf-tree.webp",
+      "mini": "previews/mini/props/14-broadleaf-tree.webp"
+    },
+    {
+      "id": "pro-15-shopping-cart",
+      "slug": "15-shopping-cart",
+      "title": "Shopping Cart",
+      "category": "props",
+      "path": "assets/props/15-shopping-cart.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A familiar shopping cart with separate wheel group, basket, and frame. Useful for object histories, shopping, economics, and movement.",
+      "actions": [
+        "enter",
+        "roll",
+        "emphasize"
+      ],
+      "anchors": {
+        "handle": [
+          100,
+          125
+        ],
+        "basket": [
+          281,
+          230
+        ],
+        "base": [
+          280,
+          438
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "wheels",
+        "frame",
+        "basket"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/15-shopping-cart.webp",
+      "mini": "previews/mini/props/15-shopping-cart.webp"
+    },
+    {
+      "id": "pro-16-delivery-box",
+      "slug": "16-delivery-box",
+      "title": "Delivery Box",
+      "category": "props",
+      "path": "assets/props/16-delivery-box.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A parcel with separate body, tape, and label. Generic nonverbal label for shipping, surprise, and commerce.",
+      "actions": [
+        "enter",
+        "tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "grip": [
+          256,
+          260
+        ],
+        "top": [
+          256,
+          189
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "body",
+        "tape",
+        "label"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/16-delivery-box.webp",
+      "mini": "previews/mini/props/16-delivery-box.webp"
+    },
+    {
+      "id": "pro-17-smartphone",
+      "slug": "17-smartphone",
+      "title": "Smartphone",
+      "category": "props",
+      "path": "assets/props/17-smartphone.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "An original generic smartphone with body, screen, and interface groups. Suitable for technology, habits, communication, and app explainers.",
+      "actions": [
+        "enter",
+        "tilt",
+        "screen-reveal"
+      ],
+      "anchors": {
+        "grip": [
+          256,
+          280
+        ],
+        "screen": [
+          256,
+          252
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "body",
+        "screen",
+        "interface"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/17-smartphone.webp",
+      "mini": "previews/mini/props/17-smartphone.webp"
+    },
+    {
+      "id": "pro-18-laptop",
+      "slug": "18-laptop",
+      "title": "Laptop",
+      "category": "props",
+      "path": "assets/props/18-laptop.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A laptop with a hinged screen group and simple chart display. Useful for work, research, technology, and productivity.",
+      "actions": [
+        "enter",
+        "tilt-screen",
+        "chart-reveal"
+      ],
+      "anchors": {
+        "hinge": [
+          256,
+          331
+        ],
+        "screen": [
+          256,
+          220
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "screen",
+        "base"
+      ],
+      "pivots": {
+        "screen": [
+          256.0,
+          331.0
+        ]
+      },
+      "preview": "previews/cards/props/18-laptop.webp",
+      "mini": "previews/mini/props/18-laptop.webp"
+    },
+    {
+      "id": "pro-19-hourglass",
+      "slug": "19-hourglass",
+      "title": "Hourglass",
+      "category": "props",
+      "path": "assets/props/19-hourglass.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A time metaphor with separate top sand, bottom sand, and stream. Use scaling/masks for symbolic progression; not a physically simulated sand flow.",
+      "actions": [
+        "enter",
+        "rotate",
+        "sand-progress"
+      ],
+      "anchors": {
+        "center": [
+          256,
+          256
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "frame",
+        "glass",
+        "sand-top",
+        "sand-bottom",
+        "sand-stream"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/19-hourglass.webp",
+      "mini": "previews/mini/props/19-hourglass.webp"
+    },
+    {
+      "id": "pro-20-compass",
+      "slug": "20-compass",
+      "title": "Compass",
+      "category": "props",
+      "path": "assets/props/20-compass.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A directional compass with independent needle and marked dial. Useful for decisions, discovery, and travel metaphors.",
+      "actions": [
+        "enter",
+        "needle-rotate",
+        "emphasize"
+      ],
+      "anchors": {
+        "needle": [
+          256,
+          272
+        ],
+        "grip": [
+          256,
+          272
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "case",
+        "dial",
+        "needle"
+      ],
+      "pivots": {
+        "needle": [
+          256.0,
+          272.0
+        ]
+      },
+      "preview": "previews/cards/props/20-compass.webp",
+      "mini": "previews/mini/props/20-compass.webp"
+    },
+    {
+      "id": "pro-21-balance-scales",
+      "slug": "21-balance-scales",
+      "title": "Balance Scales",
+      "category": "props",
+      "path": "assets/props/21-balance-scales.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A symbolic balance scale with independent beam group. Whole-beam tilt is stylized; use a more detailed rig for physically hanging pans.",
+      "actions": [
+        "enter",
+        "balance-tilt",
+        "emphasize"
+      ],
+      "anchors": {
+        "pivot": [
+          256,
+          154
+        ],
+        "left-pan": [
+          100,
+          319
+        ],
+        "right-pan": [
+          412,
+          319
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "stand",
+        "beam"
+      ],
+      "pivots": {
+        "beam": [
+          256.0,
+          154.0
+        ]
+      },
+      "preview": "previews/cards/props/21-balance-scales.webp",
+      "mini": "previews/mini/props/21-balance-scales.webp"
+    },
+    {
+      "id": "pro-22-magnifying-glass",
+      "slug": "22-magnifying-glass",
+      "title": "Magnifying Glass",
+      "category": "props",
+      "path": "assets/props/22-magnifying-glass.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A magnifying glass with separate handle and lens. Lens is a colored illustration; actual scene magnification requires a mask/compositor effect.",
+      "actions": [
+        "enter",
+        "inspect-path",
+        "tilt"
+      ],
+      "anchors": {
+        "lens": [
+          222,
+          224
+        ],
+        "grip": [
+          365,
+          369
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "handle",
+        "lens"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/22-magnifying-glass.webp",
+      "mini": "previews/mini/props/22-magnifying-glass.webp"
+    },
+    {
+      "id": "pro-23-water-flask",
+      "slug": "23-water-flask",
+      "title": "Water Flask",
+      "category": "props",
+      "path": "assets/props/23-water-flask.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A reusable flask with separate cap, body, and strap. Suitable for journeys, wellbeing, resources, and nature stories.",
+      "actions": [
+        "enter",
+        "lift-cap",
+        "sway"
+      ],
+      "anchors": {
+        "cap": [
+          256,
+          112
+        ],
+        "grip": [
+          256,
+          270
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "ground-shadow",
+        "body",
+        "cap",
+        "strap"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/props/23-water-flask.webp",
+      "mini": "previews/mini/props/23-water-flask.webp"
+    },
+    {
+      "id": "pro-24-direction-signpost",
+      "slug": "24-direction-signpost",
+      "title": "Direction Signpost",
+      "category": "props",
+      "path": "assets/props/24-direction-signpost.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A direction signpost with independently rotatable signs and simple arrows. Good for choices, journeys, and branching explanations.",
+      "actions": [
+        "enter",
+        "sign-swing"
+      ],
+      "anchors": {
+        "base": [
+          256,
+          448
+        ],
+        "upper": [
+          256,
+          193
+        ],
+        "lower": [
+          256,
+          303
+        ]
+      },
+      "tags": [
+        "prop",
+        "reusable",
+        "layered"
+      ],
+      "parts": [
+        "asset-root",
+        "post",
+        "upper-sign",
+        "lower-sign"
+      ],
+      "pivots": {
+        "upper-sign": [
+          256.0,
+          193.0
+        ],
+        "lower-sign": [
+          256.0,
+          303.0
+        ]
+      },
+      "preview": "previews/cards/props/24-direction-signpost.webp",
+      "mini": "previews/mini/props/24-direction-signpost.webp"
+    },
+    {
+      "id": "gra-01-growth-chart",
+      "slug": "01-growth-chart",
+      "title": "Growth Chart",
+      "category": "graphics",
+      "path": "assets/graphics/01-growth-chart.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A rising three-bar chart with independently animatable bars and trend arrow. Heights are illustrative, not sourced data.",
+      "actions": [
+        "bar-grow",
+        "trend-reveal"
+      ],
+      "anchors": {
+        "baseline": [
+          256,
+          407
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "axes",
+        "grid",
+        "bar-1",
+        "bar-2",
+        "bar-3",
+        "trend"
+      ],
+      "pivots": {
+        "bar-1": [
+          172.0,
+          407.0
+        ],
+        "bar-2": [
+          272.0,
+          407.0
+        ],
+        "bar-3": [
+          372.0,
+          407.0
+        ]
+      },
+      "preview": "previews/cards/graphics/01-growth-chart.webp",
+      "mini": "previews/mini/graphics/01-growth-chart.webp"
+    },
+    {
+      "id": "gra-02-comparison-panels",
+      "slug": "02-comparison-panels",
+      "title": "Comparison Panels",
+      "category": "graphics",
+      "path": "assets/graphics/02-comparison-panels.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "Two opposing panels for before/after, option A/B, benefit/risk, or comparison. Add exact labels in your compositor.",
+      "actions": [
+        "panel-reveal",
+        "emphasize-left",
+        "emphasize-right"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "left-panel",
+        "right-panel"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/02-comparison-panels.webp",
+      "mini": "previews/mini/graphics/02-comparison-panels.webp"
+    },
+    {
+      "id": "gra-03-three-step-process",
+      "slug": "03-three-step-process",
+      "title": "Three-Step Process",
+      "category": "graphics",
+      "path": "assets/graphics/03-three-step-process.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "Three clearly separated numbered steps with directional connectors. Use for processes, instructions, and causal explanations.",
+      "actions": [
+        "step-reveal",
+        "connector-reveal"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "connectors",
+        "step-1",
+        "step-2",
+        "step-3"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/03-three-step-process.webp",
+      "mini": "previews/mini/graphics/03-three-step-process.webp"
+    },
+    {
+      "id": "gra-04-branching-choice",
+      "slug": "04-branching-choice",
+      "title": "Branching Choice",
+      "category": "graphics",
+      "path": "assets/graphics/04-branching-choice.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A branching decision diagram with an initial state and two alternatives. Suitable for choices, consequences, and scenario comparisons.",
+      "actions": [
+        "branch-reveal",
+        "emphasize-left",
+        "emphasize-right"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "connectors",
+        "start",
+        "left-option",
+        "right-option"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/04-branching-choice.webp",
+      "mini": "previews/mini/graphics/04-branching-choice.webp"
+    },
+    {
+      "id": "gra-05-story-timeline",
+      "slug": "05-story-timeline",
+      "title": "Story Timeline",
+      "category": "graphics",
+      "path": "assets/graphics/05-story-timeline.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A three-milestone timeline with alternating callout locations. Add actual dates and labels through the compositor.",
+      "actions": [
+        "timeline-reveal",
+        "milestone-reveal"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "track",
+        "milestone-1",
+        "milestone-2",
+        "milestone-3"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/05-story-timeline.webp",
+      "mini": "previews/mini/graphics/05-story-timeline.webp"
+    },
+    {
+      "id": "gra-06-cause-and-effect",
+      "slug": "06-cause-and-effect",
+      "title": "Cause and Effect",
+      "category": "graphics",
+      "path": "assets/graphics/06-cause-and-effect.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A clear cause/connector/effect motif. Useful for explaining mechanisms and consequences without lengthy text.",
+      "actions": [
+        "cause-reveal",
+        "connector-reveal",
+        "effect-reveal"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "cause",
+        "connector",
+        "effect"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/06-cause-and-effect.webp",
+      "mini": "previews/mini/graphics/06-cause-and-effect.webp"
+    },
+    {
+      "id": "gra-07-focus-callout",
+      "slug": "07-focus-callout",
+      "title": "Focus Callout",
+      "category": "graphics",
+      "path": "assets/graphics/07-focus-callout.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A graphic focus frame, target, and directional pointer. Use to highlight the important detail rather than adding random decoration.",
+      "actions": [
+        "focus-pulse",
+        "pointer-enter"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "focus",
+        "target",
+        "pointer"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/07-focus-callout.webp",
+      "mini": "previews/mini/graphics/07-focus-callout.webp"
+    },
+    {
+      "id": "gra-08-question-bubble",
+      "slug": "08-question-bubble",
+      "title": "Question Bubble",
+      "category": "graphics",
+      "path": "assets/graphics/08-question-bubble.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A question speech bubble for curiosity, uncertainty, or a viewer-facing prompt. Avoid leaving an unanswered question as the only payoff.",
+      "actions": [
+        "enter",
+        "question-emphasis"
+      ],
+      "anchors": {
+        "tail": [
+          173,
+          419
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "bubble",
+        "question"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/08-question-bubble.webp",
+      "mini": "previews/mini/graphics/08-question-bubble.webp"
+    },
+    {
+      "id": "gra-09-reveal-spark",
+      "slug": "09-reveal-spark",
+      "title": "Reveal Spark",
+      "category": "graphics",
+      "path": "assets/graphics/09-reveal-spark.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A restrained reveal sparkle with independent rays and central star. Use for a discovery or payoff, not as continuous background noise.",
+      "actions": [
+        "reveal",
+        "pulse",
+        "rotate-rays"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "rays",
+        "spark"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/09-reveal-spark.webp",
+      "mini": "previews/mini/graphics/09-reveal-spark.webp"
+    },
+    {
+      "id": "gra-10-chapter-card",
+      "slug": "10-chapter-card",
+      "title": "Chapter Card",
+      "category": "graphics",
+      "path": "assets/graphics/10-chapter-card.svg",
+      "viewBox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "description": "A chapter-title card with separate paper, number badge, and placeholder lines. Replace the lines with actual text for production.",
+      "actions": [
+        "enter",
+        "badge-reveal",
+        "title-reveal"
+      ],
+      "anchors": {
+        "center": [
+          256.0,
+          256.0
+        ]
+      },
+      "tags": [
+        "explainer",
+        "diagram",
+        "motion-graphic"
+      ],
+      "parts": [
+        "asset-root",
+        "paper",
+        "badge",
+        "title-lines",
+        "corner-detail"
+      ],
+      "pivots": {},
+      "preview": "previews/cards/graphics/10-chapter-card.webp",
+      "mini": "previews/mini/graphics/10-chapter-card.webp"
+    }
+  ]
+}
