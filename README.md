@@ -134,9 +134,9 @@ Keys belong in private environment configuration or the local setup store, never
 - The current cloud media design uses public bucket URLs. Do not use confidential media until private media access is implemented.
 - Provider requests can incur charges. Serverless runtime, FFmpeg availability and browser memory/codec support can limit renders; a persistent Node/Docker host is preferred for long workloads.
 - A new installation does not need historical user data. Never commit keys, personal media, private archives or a previous deployment's credentials.
-- Release and third-party asset/license checks are pending. See the [release checklist](docs/RELEASE_CHECKLIST.md).
+- The owner confirmed the provenance and redistribution permission of the bundled media. Third-party notices and independent provider-term checks remain separate; see the [release checklist](docs/RELEASE_CHECKLIST.md).
 
 
 ## Licence
 
-Original TubeMiner software is released under the [MIT licence](LICENSE). Bundled media, third-party materials and trademarks are not covered by that grant; see the [asset rights and third-party notices](docs/ASSET_RIGHTS.md). Public distribution of the bundled media remains subject to provenance and redistribution checks.
+Original TubeMiner software is released under the [MIT licence](LICENSE). Bundled media, third-party materials and trademarks are not covered by that grant; see the [asset rights and third-party notices](docs/ASSET_RIGHTS.md). The project owner confirmed creation/generation and redistribution permission for the bundled media; this is not a blanket downstream media licence.
